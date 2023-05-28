@@ -8,7 +8,7 @@ Resolviendo el siguiente [enunciado](./enunciado.md).
 
 
 ## Modelo de clases
-![Modelo de clases](./diagram-series-peliculas.jpeg "Modelo de clases")
+![Modelo de clases](https://raw.githubusercontent.com/kashipu/series-peliculas/main/diagram-series-peliculas.jpeg "Modelo de clases")
 
 ## Glosario de terminos
 
